@@ -1,0 +1,11 @@
+npm init -y
+
+npm install express mysql2 dotenv body-parser
+
+npm install dotenv
+
+npm install ejs
+
+npm install nodemailer
+
+npm install multer
